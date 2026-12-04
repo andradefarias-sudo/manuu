@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro | Manuela Varo Molla</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Manuela <span>Varo</span></a>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="entrevista.html">Entrevista</a>
+        <a href="formulario.html" class="ativo">Cadastro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="form-card">
+      <h1>Cadastro</h1>
+      <p class="subtitle">Preencha os dados. Campos com * são obrigatórios.</p>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="nome" class="required">Nome completo</label>
+          <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="required">E-mail</label>
+          <input type="email" id="email" name="email" required placeholder="exemplo@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(19) 99999-9999">
+        </div>
+
+        <div class="form-group">
+          <label for="nascimento">Data de nascimento</label>
+          <input type="date" id="nascimento" name="nascimento">
+        </div>
+
+        <div class="form-group">
+          <label for="idade">Idade</label>
+          <input type="number" id="idade" name="idade" min="1" max="120" placeholder="Ex: 16">
+        </div>
+
+        <div class="form-group">
+          <label for="cidade">Cidade</label>
+          <select id="cidade" name="cidade">
+            <option value="">Selecione...</option>
+            <option value="indaiatuba">Indaiatuba</option>
+            <option value="salto">Salto</option>
+            <option value="itu">Itu</option>
+            <option value="campinas">Campinas</option>
+            <option value="outra">Outra</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Sexo</label>
+          <div class="radio-group">
+            <label><input type="radio" name="sexo" value="feminino"> Feminino</label>
+            <label><input type="radio" name="sexo" value="masculino"> Masculino</label>
+            <label><input type="radio" name="sexo" value="outro"> Outro</label>
+            <label><input type="radio" name="sexo" value="nao"> Prefiro não informar</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Interesses <span class="hint">(pode marcar mais de um)</span></label>
+          <div class="check-group">
+            <label><input type="checkbox" name="interesse" value="python"> Python</label>
+            <label><input type="checkbox" name="interesse" value="jogos"> Jogos / Roblox</label>
+            <label><input type="checkbox" name="interesse" value="web"> HTML / Web</label>
+            <label><input type="checkbox" name="interesse" value="java"> Java</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem">Mensagem / Observações</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Escreva aqui se quiser..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="senha">Senha de acesso <span class="hint">(exemplo)</span></label>
+          <input type="password" id="senha" name="senha" placeholder="••••••••" minlength="6">
+        </div>
+
+        <div class="form-group">
+          <div class="check-group">
+            <label>
+              <input type="checkbox" name="aceite" value="sim" required>
+              Concordo com o uso dos dados para fins acadêmicos *
+            </label>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="btn-primary">Enviar cadastro</button>
+          <button type="reset" class="btn-secondary">Limpar</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html">← Voltar ao início</a>
+  </footer>
+</body>
+</html>
